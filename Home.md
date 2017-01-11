@@ -14,3 +14,10 @@ Login redirects will break when you put ```print``` or ```echo``` statements in 
 
 ### Changing the year
 The year variable is stored in ```navigation.php``` as ```$year```, update to propagate throughout the site.
+
+### Update localities list in dropdowns
+Edit ```includes/localities.txt``` in the format: ```value|name```, for example:
+```
+Cambridge, MA|Cambridge, MA
+Boston, MA|Boston, MA
+```

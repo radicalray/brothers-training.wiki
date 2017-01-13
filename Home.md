@@ -47,3 +47,19 @@ admin:$apr1$dE6EM7ob$w9RWqDEkPpYM9ydVzqY/O1
 ```
 
 Everything should work and that page will be password-protected.
+
+### Brand New Church Setup
+You'll need to update the following files to alter database config, year, dates, localities supported
+```
+psl-config.php
+global-config.php
+localities.txt
+header.html
+navigation.php
+```
+
+### Backup db + schema
+Run the following php file in the project
+```
+php -f db_backup.php
+```

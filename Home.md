@@ -61,5 +61,5 @@ navigation.php
 ### Backup db + schema
 Run the following php file in the project
 ```
-php -f db_backup.php
+php -f backup_db.php
 ```

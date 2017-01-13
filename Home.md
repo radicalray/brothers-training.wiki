@@ -27,7 +27,7 @@ Boston, MA|Boston, MA
 If ```portal/admin/register.php``` breaks in production, it's usually b/c the ```.htaccess``` file isn't setup correctly. Check to make sure the path is correct:
 
 ```
-AuthUserFile #path_to_.htpasswd#
+AuthUserFile #absolute_path_to_.htpasswd#
 AuthName Register
 AuthType Basic
 <Files "register.php">

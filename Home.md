@@ -21,3 +21,29 @@ Edit ```includes/localities.txt``` in the format: ```value|name```, for example:
 Cambridge, MA|Cambridge, MA
 Boston, MA|Boston, MA
 ```
+
+### Adding users to .htaccess to register admin members
+
+If ```portal/admin/register.php``` breaks in production, it's usually b/c the ```.htaccess``` file isn't setup correctly. Check to make sure the path is correct:
+
+```
+AuthUserFile #path_to_.htpasswd#
+AuthName Register
+AuthType Basic
+<Files "register.php">
+  require valid-user
+</Files>
+```
+
+To generate new users to add to the ```.htpasswd``` file, do this (on Macbook):
+```
+htpasswd -nb username password
+```
+
+You'll get a string like this to put into the ```.htpasswd``` file.
+
+```
+admin:$apr1$dE6EM7ob$w9RWqDEkPpYM9ydVzqY/O1
+```
+
+Everything should work and that page will be password-protected.

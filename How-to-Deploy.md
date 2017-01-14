@@ -3,11 +3,12 @@ It's generally recommended that you make changes locally, test it, commit and pu
 
 Download [Source Tree](https://www.sourcetreeapp.com/) to commit and push
 
-SSH into production and run git pull from project directory to pull the latest changes to production:
+SSH into production, backup the database, and run git pull from project directory to pull the latest changes to production:
 
 ```
 ssh user@hostname (Ask Stephen for this info)
 cd brotherstraining.churchincambridge.org
+backup
 git pull
 ```
 

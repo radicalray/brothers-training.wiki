@@ -63,3 +63,18 @@ Run the following php file in the project
 ```
 php -f backup_db.php
 ```
+
+### How to show errors when debugging
+
+To see any errors in page (much easier than tailing the logs), follow these instructions:
+
+Go to ```Applications/Mamp/bin/php/phpVERSION/conf/php.ini```
+Set
+```
+error_reporting=E_ALL
+display_errors=On
+```
+
+### How to see warning (non-fatal) errors
+
+To see warnings, you'll need to comment out the line ```error_reporting(E_ERROR | E_PARSE);``` in ```psl-config.php```. 

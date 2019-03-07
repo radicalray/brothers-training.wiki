@@ -78,3 +78,12 @@ display_errors=On
 ### How to see warning (non-fatal) errors
 
 To see warnings, you'll need to comment out the line ```error_reporting(E_ERROR | E_PARSE);``` in ```psl-config.php```. 
+
+### How to create a new branch off of existing one
+Fork with:
+```
+git co -B <new_branch_name>
+git push origin <new_branch_name>
+```
+
+Now, you can check out the new branch anywhere with `git fetch --all` + `git co <new_branch_name>`
